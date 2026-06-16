@@ -1,0 +1,14 @@
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\bin\Debug\net8.0\GymManagementSystem.DAL.deps.json
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\bin\Debug\net8.0\GymManagementSystem.DAL.runtimeconfig.json
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\bin\Debug\net8.0\GymManagementSystem.DAL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\bin\Debug\net8.0\GymManagementSystem.DAL.pdb
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.csproj.AssemblyReference.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.AssemblyInfoInputs.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.AssemblyInfo.cs
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.csproj.CoreCompileInputs.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\refint\GymManagementSystem.DAL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.pdb
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\GymManagementSystem.DAL.genruntimeconfig.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.DAL\obj\Debug\net8.0\ref\GymManagementSystem.DAL.dll

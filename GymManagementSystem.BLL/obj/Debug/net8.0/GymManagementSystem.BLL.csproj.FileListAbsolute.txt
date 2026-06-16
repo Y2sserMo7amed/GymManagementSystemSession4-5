@@ -1,0 +1,15 @@
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\bin\Debug\net8.0\GymManagementSystem.BLL.deps.json
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\bin\Debug\net8.0\GymManagementSystem.BLL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\bin\Debug\net8.0\GymManagementSystem.BLL.pdb
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\bin\Debug\net8.0\GymManagementSystem.DAL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\bin\Debug\net8.0\GymManagementSystem.DAL.pdb
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.csproj.AssemblyReference.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.AssemblyInfoInputs.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.AssemblyInfo.cs
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.csproj.CoreCompileInputs.cache
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManag.A95DD653.Up2Date
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\refint\GymManagementSystem.BLL.dll
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\GymManagementSystem.BLL.pdb
+C:\Users\yasse\Downloads\GymManagementSystem_WithAnalytics (1)\GymSolution\GymManagementSystem.BLL\obj\Debug\net8.0\ref\GymManagementSystem.BLL.dll
